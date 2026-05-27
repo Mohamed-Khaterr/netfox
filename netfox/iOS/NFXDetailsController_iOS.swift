@@ -138,6 +138,7 @@ class NFXDetailsController_iOS: NFXDetailsController, MFMailComposeViewControlle
         textView.font = UIFont.NFXFont(size: 13)
         textView.textColor = UIColor.NFXGray44Color()
         textView.isEditable = false
+        textView.isScrollEnabled = false
         textView.attributedText = content
         textView.sizeToFit()
         textView.isUserInteractionEnabled = true
